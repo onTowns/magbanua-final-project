@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* movement pag click sang navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* transitions sa links kag buttons */
+a {
+    transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+a:hover {
+    color: #5eead4;
+}
+
+a:active {
+    transform: scale(0.96);
+}
+
+a:focus-visible {
+    outline: 2px solid #5eead4;
+    outline-offset: 4px;
+}
+
+/* skill card */
+.skill {
+    background-color: #134e4a;
+    padding: 18px;
+    border-radius: 8px;
+    color: #ccfbf1;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill:hover {
+    background-color: #0f766e;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(20, 184, 166, 0.15);
+}
+
+/* project card*/
+.project {
+    background-color: #0f172a;
+    border: 1px solid #134e4a;
+    border-radius: 8px;
+    padding: 16px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project:hover {
+    transform: translateY(-6px);
+    border-color: #2dd4bf;
+    box-shadow: 0 10px 22px rgba(20, 184, 166, 0.14);
+}
+
+.project:active {
+    transform: translateY(-2px) scale(0.99);
+}
+
+/* project pic may transition */
+.project-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: #134e4a;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.project:hover .project-image {
+    filter: brightness(1.08);
+}
+
+/* text dalom sang project titles */
+.project-info {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-top: 8px;
+}
